@@ -12,7 +12,7 @@ public abstract class EntityMixin {
     private void espstyle$forceGlow(CallbackInfoReturnable<Boolean> cir) {
         if (EspClient.shouldEsp((Entity) (Object) this)) cir.setReturnValue(true);
     }
-    @Inject(method = "getTeamColor", at = @At("HEAD"), cancellable = true)
+    @Inject(method = "getTeamColorValue", at = @At("HEAD"), cancellable = true)
     private void espstyle$glowColor(CallbackInfoReturnable<Integer> cir) {
         if (EspClient.shouldEsp((Entity) (Object) this)) cir.setReturnValue(EspPulse.getGlowColor(EspClient.config()));
     }
